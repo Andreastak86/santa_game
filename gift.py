@@ -17,7 +17,6 @@ class Gift:
 
         self.rect.y = random.randint(0, self.height - self.size)
 
-
     def draw(self, screen):
         pygame.draw.rect(screen, (200, 30, 45), self.rect)
         pygame.draw.rect(
